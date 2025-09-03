@@ -34,3 +34,5 @@ En esta sección veremos:
 • LinkedSignal
 • HashRouter
 • Despliegues
+
+Es una sección bastante completa que nos ayudará mucho a comprender el funcionamiento de Angular.
