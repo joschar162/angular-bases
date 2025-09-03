@@ -1,0 +1,17 @@
+<h1>Dragon Ball Page</h1>
+<hr />
+
+<section class="row">
+  <div class="col-12 col-sm-6">
+    <dragonball-hero-add
+      (newHero)="dragonballService.addHero($event)"
+    ></dragonball-hero-add>
+  </div>
+
+  <div class="col-12 col-sm-6">
+    <app-character-list
+      [characters]="dragonballService.characters()"
+      listName="Lista de personajes fuertes"
+    ></app-character-list>
+  </div>
+</section>
